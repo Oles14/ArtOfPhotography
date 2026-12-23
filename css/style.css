@@ -771,15 +771,22 @@ select:focus-visible {
     text-align: center;
 }
 
+
 .history-small-figure img {
     display: block;
-    width: 100%;
-    height: 400px;
-    max-height: none;
-    object-fit: contain;
+
+    width: auto;
+    height: auto;
+
+    max-width: 100%;
+    max-height: 400px;
+
+    margin: 0 auto;
+
     border-radius: 14px;
     cursor: zoom-in;
 }
+
 
 .history-small-figure figcaption {
     margin-top: 12px;
@@ -2961,3 +2968,7 @@ body,
     }
 
 }
+
+
+
+
